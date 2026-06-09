@@ -1,0 +1,40 @@
+{
+  "feature_names": [
+    "eeg_delta_power",
+    "eeg_delta_rel",
+    "eeg_theta_power",
+    "eeg_theta_rel",
+    "eeg_alpha_power",
+    "eeg_alpha_rel",
+    "eeg_beta_power",
+    "eeg_beta_rel",
+    "eeg_gamma_power",
+    "eeg_gamma_rel",
+    "eeg_delta_theta_ratio",
+    "eeg_alpha_theta_ratio",
+    "eeg_slow_wave_ratio",
+    "eeg_mean",
+    "eeg_std",
+    "eeg_kurtosis",
+    "eeg_skew",
+    "eeg_rms",
+    "eog_mean",
+    "eog_std",
+    "eog_max_abs",
+    "eog_rms",
+    "eog_slow_movements",
+    "eog_rapid_movements",
+    "eog_movement_ratio"
+  ],
+  "fs_model": 100,
+  "fs_device": 500,
+  "epoch_sec": 30,
+  "stages": {
+    "0": "Wake",
+    "1": "N1",
+    "2": "N2",
+    "3": "N3",
+    "4": "REM"
+  },
+  "version": "2.0"
+}
